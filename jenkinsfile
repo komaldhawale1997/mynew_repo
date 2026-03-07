@@ -9,7 +9,7 @@ pipeline {
     stages {   
         stage('Compile') {
             steps {
-        echo'mvn compile'
+        echo'mvn compile '
             }
         }
         
